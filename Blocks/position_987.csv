@@ -1,0 +1,1001 @@
+job_index,weight,forward_position_987
+0,10000000000,attained
+1,10200000000,attained
+2,10404000000,attained
+3,10612080000,attained
+4,10824321600,attained
+5,11040808032,attained
+6,11261624193,attained
+7,11486856677,attained
+8,11716593811,attained
+9,11950925688,attained
+10,12189944202,attained
+11,12433743087,attained
+12,12682417949,attained
+13,12936066308,attained
+14,13194787635,attained
+15,13458683388,attained
+16,13727857056,attained
+17,14002414198,attained
+18,14282462482,attained
+19,14568111732,attained
+20,14859473967,attained
+21,15156663447,attained
+22,15459796716,attained
+23,15768992651,attained
+24,16084372505,attained
+25,16406059956,attained
+26,16734181156,attained
+27,17068864780,attained
+28,17410242076,attained
+29,17758446918,attained
+30,18113615857,attained
+31,18475888175,attained
+32,18845405939,attained
+33,19222314058,attained
+34,19606760340,attained
+35,19998895547,attained
+36,20398873458,attained
+37,20806850928,attained
+38,21222987947,attained
+39,21647447706,attained
+40,22080396661,attained
+41,22522004595,attained
+42,22972444687,attained
+43,23431893581,attained
+44,23900531453,attained
+45,24378542083,attained
+46,24866112925,attained
+47,25363435184,attained
+48,25870703888,attained
+49,26388117966,attained
+50,26915880326,attained
+51,27454197933,attained
+52,28003281892,attained
+53,28563347530,attained
+54,29134614481,attained
+55,29717306771,attained
+56,30311652907,attained
+57,30917885966,attained
+58,31536243686,attained
+59,32166968560,attained
+60,32810307932,attained
+61,33466514091,attained
+62,34135844373,attained
+63,34818561261,attained
+64,35514932487,attained
+65,36225231137,attained
+66,36949735760,attained
+67,37688730476,already in the forced ending
+68,38442505086,attained
+69,39211355188,attained
+70,39995582292,attained
+71,40795493938,attained
+72,41611403817,attained
+73,42443631894,attained
+74,43292504532,attained
+75,44158354623,attained
+76,45041521716,attained
+77,45942352151,attained
+78,46861199195,attained
+79,47798423179,attained
+80,48754391643,attained
+81,49729479476,attained
+82,50724069066,attained
+83,51738550448,attained
+84,52773321457,attained
+85,53828787887,attained
+86,54905363645,attained
+87,56003470918,attained
+88,57123540337,attained
+89,58266011144,attained
+90,59431331367,attained
+91,60619957995,attained
+92,61832357155,attained
+93,63069004299,attained
+94,64330384385,attained
+95,65616992073,attained
+96,66929331915,attained
+97,68267918554,attained
+98,69633276926,attained
+99,71025942465,attained
+100,72446461315,attained
+101,73895390542,attained
+102,75373298353,attained
+103,76880764321,attained
+104,78418379608,attained
+105,79986747201,attained
+106,81586482146,attained
+107,83218211789,attained
+108,84882576025,attained
+109,86580227546,attained
+110,88311832097,attained
+111,90078068739,attained
+112,91879630114,attained
+113,93717222717,attained
+114,95591567172,attained
+115,97503398516,attained
+116,99453466487,attained
+117,101442535817,attained
+118,103471386534,attained
+119,105540814265,attained
+120,107651630551,attained
+121,109804663163,attained
+122,112000756427,already in the forced ending
+123,114240771556,attained
+124,116525586988,attained
+125,118856098728,attained
+126,121233220703,attained
+127,123657885118,attained
+128,126131042821,attained
+129,128653663678,attained
+130,131226736952,attained
+131,133851271692,attained
+132,136528297126,attained
+133,139258863069,attained
+134,142044040331,attained
+135,144884921138,attained
+136,147782619561,attained
+137,150738271953,attained
+138,153753037393,attained
+139,156828098141,attained
+140,159964660104,attained
+141,163163953307,attained
+142,166427232374,attained
+143,169755777022,attained
+144,173150892563,attained
+145,176613910415,attained
+146,180146188624,attained
+147,183749112397,attained
+148,187424094645,attained
+149,191172576538,attained
+150,194996028069,attained
+151,198895948631,attained
+152,202873867604,attained
+153,206931344957,attained
+154,211069971857,attained
+155,215291371295,attained
+156,219597198721,attained
+157,223989142696,attained
+158,228468925550,attained
+159,233038304061,attained
+160,237699070143,attained
+161,242453051546,attained
+162,247302112577,attained
+163,252248154829,attained
+164,257293117926,attained
+165,262438980285,attained
+166,267687759891,attained
+167,273041515089,attained
+168,278502345391,attained
+169,284072392299,attained
+170,289753840145,attained
+171,295548916948,already in the forced ending
+172,301459895287,attained
+173,307489093193,attained
+174,313638875057,attained
+175,319911652559,attained
+176,326309885611,attained
+177,332836083324,attained
+178,339492804991,attained
+179,346282661091,attained
+180,353208314313,attained
+181,360272480600,attained
+182,367477930212,attained
+183,374827488817,attained
+184,382324038594,attained
+185,389970519366,attained
+186,397769929754,attained
+187,405725328350,attained
+188,413839834917,attained
+189,422116631616,attained
+190,430558964249,attained
+191,439170143534,attained
+192,447953546405,attained
+193,456912617334,attained
+194,466050869681,attained
+195,475371887075,attained
+196,484879324817,attained
+197,494576911314,attained
+198,504468449541,attained
+199,514557818532,attained
+200,524848974903,attained
+201,535345954402,attained
+202,546052873491,attained
+203,556973930961,attained
+204,568113409581,attained
+205,579475677773,attained
+206,591065191329,attained
+207,602886495156,attained
+208,614944225060,attained
+209,627243109562,attained
+210,639787971754,attained
+211,652583731190,attained
+212,665635405814,attained
+213,678948113931,attained
+214,692527076210,attained
+215,706377617735,attained
+216,720505170090,already in the forced ending
+217,734915273492,attained
+218,749613578962,attained
+219,764605850542,attained
+220,779897967553,attained
+221,795495926905,attained
+222,811405845444,attained
+223,827633962353,attained
+224,844186641601,attained
+225,861070374434,attained
+226,878291781923,attained
+227,895857617562,attained
+228,913774769914,attained
+229,932050265313,attained
+230,950691270620,attained
+231,969705096033,attained
+232,989099197954,attained
+233,1008881181914,attained
+234,1029058805553,attained
+235,1049639981665,attained
+236,1070632781299,attained
+237,1092045436925,attained
+238,1113886345664,attained
+239,1136164072578,attained
+240,1158887354030,attained
+241,1182065101111,attained
+242,1205706403134,attained
+243,1229820531197,attained
+244,1254416941821,attained
+245,1279505280658,attained
+246,1305095386272,attained
+247,1331197293998,attained
+248,1357821239878,attained
+249,1384977664676,attained
+250,1412677217970,attained
+251,1440930762330,attained
+252,1469749377577,attained
+253,1499144365129,attained
+254,1529127252432,attained
+255,1559709797481,attained
+256,1590903993431,attained
+257,1622722073300,attained
+258,1655176514766,attained
+259,1688280045062,already in the forced ending
+260,1722045645964,attained
+261,1756486558884,attained
+262,1791616290062,attained
+263,1827448615864,attained
+264,1863997588182,attained
+265,1901277539946,attained
+266,1939303090745,attained
+267,1978089152560,attained
+268,2017650935612,attained
+269,2058003954325,attained
+270,2099164033412,attained
+271,2141147314081,attained
+272,2183970260363,attained
+273,2227649665571,attained
+274,2272202658883,attained
+275,2317646712061,attained
+276,2363999646303,attained
+277,2411279639230,attained
+278,2459505232015,attained
+279,2508695336656,attained
+280,2558869243390,attained
+281,2610046628258,exceeds the allowance at threshold 599
+282,2662247560824,exceeds the allowance at threshold 599
+283,2715492512041,exceeds the allowance at threshold 599
+284,2769802362282,exceeds the allowance at threshold 599
+285,2825198409528,exceeds the allowance at threshold 599
+286,2881702377719,exceeds the allowance at threshold 599
+287,2939336425274,exceeds the allowance at threshold 599
+288,2998123153780,exceeds the allowance at threshold 599
+289,3058085616856,exceeds the allowance at threshold 599
+290,3119247329194,exceeds the allowance at threshold 599
+291,3181632275778,exceeds the allowance at threshold 599
+292,3245264921294,exceeds the allowance at threshold 599
+293,3310170219720,exceeds the allowance at threshold 599
+294,3376373624115,exceeds the allowance at threshold 599
+295,3443901096598,exceeds the allowance at threshold 599
+296,3512779118530,exceeds the allowance at threshold 599
+297,3583034700901,exceeds the allowance at threshold 599
+298,3654695394920,exceeds the allowance at threshold 599
+299,3727789302819,exceeds the allowance at threshold 599
+300,3802345088876,already in the forced ending
+301,3878391990654,exceeds the allowance at threshold 599
+302,3955959830468,exceeds the allowance at threshold 599
+303,4035079027078,exceeds the allowance at threshold 599
+304,4115780607620,exceeds the allowance at threshold 599
+305,4198096219773,exceeds the allowance at threshold 599
+306,4282058144169,exceeds the allowance at threshold 599
+307,4367699307053,exceeds the allowance at threshold 599
+308,4455053293195,exceeds the allowance at threshold 599
+309,4544154359059,exceeds the allowance at threshold 599
+310,4635037446241,exceeds the allowance at threshold 599
+311,4727738195166,exceeds the allowance at threshold 599
+312,4822292959070,exceeds the allowance at threshold 599
+313,4918738818252,exceeds the allowance at threshold 599
+314,5017113594618,exceeds the allowance at threshold 599
+315,5117455866511,exceeds the allowance at threshold 599
+316,5219804983842,exceeds the allowance at threshold 599
+317,5324201083519,exceeds the allowance at threshold 599
+318,5430685105190,exceeds the allowance at threshold 599
+319,5539298807294,exceeds the allowance at threshold 599
+320,5650084783440,exceeds the allowance at threshold 599
+321,5763086479109,exceeds the allowance at threshold 599
+322,5878348208692,exceeds the allowance at threshold 599
+323,5995915172866,exceeds the allowance at threshold 599
+324,6115833476324,exceeds the allowance at threshold 599
+325,6238150145851,exceeds the allowance at threshold 599
+326,6362913148769,exceeds the allowance at threshold 599
+327,6490171411745,exceeds the allowance at threshold 599
+328,6619974839980,exceeds the allowance at threshold 599
+329,6752374336780,exceeds the allowance at threshold 599
+330,6887421823516,exceeds the allowance at threshold 599
+331,7025170259987,exceeds the allowance at threshold 599
+332,7165673665187,exceeds the allowance at threshold 599
+333,7308987138491,exceeds the allowance at threshold 599
+334,7455166881261,exceeds the allowance at threshold 599
+335,7604270218887,exceeds the allowance at threshold 599
+336,7756355623265,exceeds the allowance at threshold 599
+337,7911482735731,exceeds the allowance at threshold 599
+338,8069712390446,exceeds the allowance at threshold 599
+339,8231106638255,exceeds the allowance at threshold 599
+340,8395728771021,already in the forced ending
+341,8563643346442,exceeds the allowance at threshold 599
+342,8734916213371,exceeds the allowance at threshold 599
+343,8909614537639,exceeds the allowance at threshold 599
+344,9087806828392,exceeds the allowance at threshold 599
+345,9269562964960,exceeds the allowance at threshold 599
+346,9454954224260,exceeds the allowance at threshold 599
+347,9644053308746,exceeds the allowance at threshold 599
+348,9836934374921,exceeds the allowance at threshold 599
+349,10033673062420,exceeds the allowance at threshold 599
+350,10234346523669,exceeds the allowance at threshold 599
+351,10439033454143,exceeds the allowance at threshold 599
+352,10647814123226,exceeds the allowance at threshold 599
+353,10860770405691,exceeds the allowance at threshold 599
+354,11077985813805,exceeds the allowance at threshold 599
+355,11299545530082,exceeds the allowance at threshold 599
+356,11525536440684,exceeds the allowance at threshold 599
+357,11756047169498,exceeds the allowance at threshold 599
+358,11991168112888,exceeds the allowance at threshold 599
+359,12230991475146,exceeds the allowance at threshold 599
+360,12475611304649,exceeds the allowance at threshold 599
+361,12725123530742,exceeds the allowance at threshold 599
+362,12979626001357,exceeds the allowance at threshold 599
+363,13239218521385,exceeds the allowance at threshold 599
+364,13504002891813,exceeds the allowance at threshold 599
+365,13774082949650,exceeds the allowance at threshold 599
+366,14049564608643,exceeds the allowance at threshold 599
+367,14330555900816,exceeds the allowance at threshold 599
+368,14617167018833,exceeds the allowance at threshold 599
+369,14909510359210,exceeds the allowance at threshold 599
+370,15207700566395,exceeds the allowance at threshold 599
+371,15511854577723,exceeds the allowance at threshold 599
+372,15822091669278,exceeds the allowance at threshold 599
+373,16138533502664,exceeds the allowance at threshold 599
+374,16461304172718,exceeds the allowance at threshold 599
+375,16790530256173,exceeds the allowance at threshold 599
+376,17126340861297,exceeds the allowance at threshold 599
+377,17468867678523,exceeds the allowance at threshold 599
+378,17818245032094,exceeds the allowance at threshold 599
+379,18174609932736,already in the forced ending
+380,18538102131391,exceeds the allowance at threshold 599
+381,18908864174019,exceeds the allowance at threshold 599
+382,19287041457500,exceeds the allowance at threshold 599
+383,19672782286650,exceeds the allowance at threshold 599
+384,20066237932383,exceeds the allowance at threshold 599
+385,20467562691031,exceeds the allowance at threshold 599
+386,20876913944852,exceeds the allowance at threshold 599
+387,21294452223750,exceeds the allowance at threshold 599
+388,21720341268225,exceeds the allowance at threshold 599
+389,22154748093590,exceeds the allowance at threshold 599
+390,22597843055462,exceeds the allowance at threshold 599
+391,23049799916572,exceeds the allowance at threshold 599
+392,23510795914904,exceeds the allowance at threshold 599
+393,23981011833203,exceeds the allowance at threshold 599
+394,24460632069868,exceeds the allowance at threshold 599
+395,24949844711266,exceeds the allowance at threshold 599
+396,25448841605492,exceeds the allowance at threshold 599
+397,25957818437602,exceeds the allowance at threshold 599
+398,26476974806355,exceeds the allowance at threshold 599
+399,27006514302483,exceeds the allowance at threshold 599
+400,27546644588533,exceeds the allowance at threshold 599
+401,28097577480304,exceeds the allowance at threshold 599
+402,28659529029911,exceeds the allowance at threshold 599
+403,29232719610510,exceeds the allowance at threshold 599
+404,29817374002721,exceeds the allowance at threshold 599
+405,30413721482776,exceeds the allowance at threshold 599
+406,31021995912432,exceeds the allowance at threshold 599
+407,31642435830681,exceeds the allowance at threshold 599
+408,32275284547295,exceeds the allowance at threshold 599
+409,32920790238241,exceeds the allowance at threshold 599
+410,33579206043006,exceeds the allowance at threshold 599
+411,34250790163867,exceeds the allowance at threshold 599
+412,34935805967145,exceeds the allowance at threshold 599
+413,35634522086488,exceeds the allowance at threshold 599
+414,36347212528218,exceeds the allowance at threshold 599
+415,37074156778783,exceeds the allowance at threshold 599
+416,37815639914359,exceeds the allowance at threshold 599
+417,38571952712647,already in the forced ending
+418,39343391766900,exceeds the allowance at threshold 599
+419,40130259602238,exceeds the allowance at threshold 599
+420,40932864794283,exceeds the allowance at threshold 599
+421,41751522090169,exceeds the allowance at threshold 599
+422,42586552531973,exceeds the allowance at threshold 599
+423,43438283582613,exceeds the allowance at threshold 599
+424,44307049254266,exceeds the allowance at threshold 599
+425,45193190239352,exceeds the allowance at threshold 599
+426,46097054044140,exceeds the allowance at threshold 599
+427,47018995125023,exceeds the allowance at threshold 599
+428,47959375027524,exceeds the allowance at threshold 599
+429,48918562528075,exceeds the allowance at threshold 599
+430,49896933778637,exceeds the allowance at threshold 599
+431,50894872454210,exceeds the allowance at threshold 599
+432,51912769903295,exceeds the allowance at threshold 599
+433,52951025301361,exceeds the allowance at threshold 599
+434,54010045807389,exceeds the allowance at threshold 599
+435,55090246723537,exceeds the allowance at threshold 599
+436,56192051658008,exceeds the allowance at threshold 599
+437,57315892691169,exceeds the allowance at threshold 599
+438,58462210544993,exceeds the allowance at threshold 599
+439,59631454755893,exceeds the allowance at threshold 599
+440,60824083851011,exceeds the allowance at threshold 599
+441,62040565528032,exceeds the allowance at threshold 599
+442,63281376838593,exceeds the allowance at threshold 599
+443,64547004375365,exceeds the allowance at threshold 599
+444,65837944462873,exceeds the allowance at threshold 599
+445,67154703352131,exceeds the allowance at threshold 599
+446,68497797419174,exceeds the allowance at threshold 599
+447,69867753367558,exceeds the allowance at threshold 599
+448,71265108434910,exceeds the allowance at threshold 599
+449,72690410603609,exceeds the allowance at threshold 599
+450,74144218815682,exceeds the allowance at threshold 599
+451,75627103191996,exceeds the allowance at threshold 599
+452,77139645255836,exceeds the allowance at threshold 599
+453,78682438160953,exceeds the allowance at threshold 599
+454,80256086924173,already in the forced ending
+455,81861208662657,exceeds the allowance at threshold 599
+456,83498432835911,exceeds the allowance at threshold 599
+457,85168401492630,exceeds the allowance at threshold 599
+458,86871769522483,exceeds the allowance at threshold 599
+459,88609204912933,exceeds the allowance at threshold 599
+460,90381389011192,exceeds the allowance at threshold 599
+461,92189016791416,exceeds the allowance at threshold 599
+462,94032797127245,exceeds the allowance at threshold 599
+463,95913453069790,exceeds the allowance at threshold 599
+464,97831722131186,exceeds the allowance at threshold 599
+465,99788356573810,exceeds the allowance at threshold 599
+466,101784123705287,exceeds the allowance at threshold 599
+467,103819806179393,exceeds the allowance at threshold 599
+468,105896202302981,exceeds the allowance at threshold 599
+469,108014126349041,exceeds the allowance at threshold 599
+470,110174408876022,exceeds the allowance at threshold 599
+471,112377897053543,exceeds the allowance at threshold 599
+472,114625454994614,exceeds the allowance at threshold 599
+473,116917964094507,exceeds the allowance at threshold 599
+474,119256323376398,exceeds the allowance at threshold 599
+475,121641449843926,exceeds the allowance at threshold 599
+476,124074278840805,exceeds the allowance at threshold 599
+477,126555764417622,exceeds the allowance at threshold 599
+478,129086879705975,exceeds the allowance at threshold 599
+479,131668617300095,exceeds the allowance at threshold 599
+480,134301989646097,exceeds the allowance at threshold 599
+481,136988029439019,exceeds the allowance at threshold 599
+482,139727790027800,exceeds the allowance at threshold 599
+483,142522345828356,exceeds the allowance at threshold 599
+484,145372792744924,exceeds the allowance at threshold 599
+485,148280248599823,exceeds the allowance at threshold 599
+486,151245853571820,exceeds the allowance at threshold 599
+487,154270770643257,exceeds the allowance at threshold 599
+488,157356186056123,exceeds the allowance at threshold 599
+489,160503309777246,exceeds the allowance at threshold 599
+490,163713375972791,exceeds the allowance at threshold 599
+491,166987643492247,already in the forced ending
+492,170327396362092,exceeds the allowance at threshold 599
+493,173733944289334,exceeds the allowance at threshold 599
+494,177208623175121,exceeds the allowance at threshold 599
+495,180752795638624,exceeds the allowance at threshold 599
+496,184367851551397,exceeds the allowance at threshold 599
+497,188055208582425,exceeds the allowance at threshold 599
+498,191816312754074,exceeds the allowance at threshold 599
+499,195652639009156,exceeds the allowance at threshold 599
+500,199565691789340,exceeds the allowance at threshold 599
+501,203557005625127,exceeds the allowance at threshold 599
+502,207628145737630,exceeds the allowance at threshold 599
+503,211780708652383,exceeds the allowance at threshold 599
+504,216016322825431,exceeds the allowance at threshold 599
+505,220336649281940,exceeds the allowance at threshold 599
+506,224743382267579,exceeds the allowance at threshold 599
+507,229238249912931,exceeds the allowance at threshold 599
+508,233823014911190,exceeds the allowance at threshold 599
+509,238499475209414,exceeds the allowance at threshold 599
+510,243269464713603,exceeds the allowance at threshold 599
+511,248134854007876,exceeds the allowance at threshold 599
+512,253097551088034,exceeds the allowance at threshold 599
+513,258159502109795,exceeds the allowance at threshold 599
+514,263322692151991,exceeds the allowance at threshold 599
+515,268589145995031,exceeds the allowance at threshold 599
+516,273960928914932,exceeds the allowance at threshold 599
+517,279440147493231,exceeds the allowance at threshold 599
+518,285028950443096,exceeds the allowance at threshold 599
+519,290729529451958,exceeds the allowance at threshold 599
+520,296544120040998,exceeds the allowance at threshold 599
+521,302475002441818,exceeds the allowance at threshold 599
+522,308524502490655,exceeds the allowance at threshold 599
+523,314694992540469,exceeds the allowance at threshold 599
+524,320988892391279,exceeds the allowance at threshold 599
+525,327408670239105,exceeds the allowance at threshold 599
+526,333956843643888,exceeds the allowance at threshold 599
+527,340635980516766,already in the forced ending
+528,347448700127102,exceeds the allowance at threshold 599
+529,354397674129645,exceeds the allowance at threshold 599
+530,361485627612238,exceeds the allowance at threshold 599
+531,368715340164483,exceeds the allowance at threshold 599
+532,376089646967773,exceeds the allowance at threshold 599
+533,383611439907129,exceeds the allowance at threshold 599
+534,391283668705272,exceeds the allowance at threshold 599
+535,399109342079378,exceeds the allowance at threshold 599
+536,407091528920966,exceeds the allowance at threshold 599
+537,415233359499386,exceeds the allowance at threshold 599
+538,423538026689374,exceeds the allowance at threshold 599
+539,432008787223162,exceeds the allowance at threshold 599
+540,440648962967626,exceeds the allowance at threshold 599
+541,449461942226979,exceeds the allowance at threshold 599
+542,458451181071519,exceeds the allowance at threshold 599
+543,467620204692950,exceeds the allowance at threshold 599
+544,476972608786809,exceeds the allowance at threshold 599
+545,486512060962546,exceeds the allowance at threshold 599
+546,496242302181797,exceeds the allowance at threshold 599
+547,506167148225433,exceeds the allowance at threshold 599
+548,516290491189942,exceeds the allowance at threshold 599
+549,526616301013741,exceeds the allowance at threshold 599
+550,537148627034016,exceeds the allowance at threshold 599
+551,547891599574697,exceeds the allowance at threshold 599
+552,558849431566191,exceeds the allowance at threshold 599
+553,570026420197515,exceeds the allowance at threshold 599
+554,581426948601466,exceeds the allowance at threshold 599
+555,593055487573496,exceeds the allowance at threshold 599
+556,604916597324966,exceeds the allowance at threshold 599
+557,617014929271466,exceeds the allowance at threshold 599
+558,629355227856896,exceeds the allowance at threshold 599
+559,641942332414034,exceeds the allowance at threshold 599
+560,654781179062315,exceeds the allowance at threshold 599
+561,667876802643562,exceeds the allowance at threshold 599
+562,681234338696434,exceeds the allowance at threshold 599
+563,694859025470363,already in the forced ending
+564,708756205979771,would change the next record
+565,722931330099367,would change the next record
+566,737389956701355,would change the next record
+567,752137755835383,would change the next record
+568,767180510952091,would change the next record
+569,782524121171133,would change the next record
+570,798174603594556,would change the next record
+571,814138095666448,would change the next record
+572,830420857579777,would change the next record
+573,847029274731373,would change the next record
+574,863969860226001,would change the next record
+575,881249257430522,would change the next record
+576,898874242579133,would change the next record
+577,916851727430716,would change the next record
+578,935188761979331,would change the next record
+579,953892537218918,would change the next record
+580,972970387963297,would change the next record
+581,992429795722563,would change the next record
+582,1012278391637015,would change the next record
+583,1032523959469756,would change the next record
+584,1053174438659152,would change the next record
+585,1074237927432336,would change the next record
+586,1095722685980983,would change the next record
+587,1117637139700603,would change the next record
+588,1139989882494616,would change the next record
+589,1162789680144509,would change the next record
+590,1186045473747400,would change the next record
+591,1209766383222348,would change the next record
+592,1233961710886795,would change the next record
+593,1258640945104531,would change the next record
+594,1283813764006622,would change the next record
+595,1309490039286755,would change the next record
+596,1335679840072491,would change the next record
+597,1362393436873941,would change the next record
+598,1389641305611420,attained
+599,1417434131723649,would change the next record
+600,1445782814358122,would change the next record
+601,1474698470645285,would change the next record
+602,1504192440058191,would change the next record
+603,1534276288859355,would change the next record
+604,1564961814636543,would change the next record
+605,1596261050929274,would change the next record
+606,1628186271947860,would change the next record
+607,1660749997386818,would change the next record
+608,1693964997334555,would change the next record
+609,1727844297281247,would change the next record
+610,1762401183226872,would change the next record
+611,1797649206891410,would change the next record
+612,1833602191029239,would change the next record
+613,1870274234849824,would change the next record
+614,1907679719546821,would change the next record
+615,1945833313937758,would change the next record
+616,1984749980216514,would change the next record
+617,2024444979820845,would change the next record
+618,2064933879417262,would change the next record
+619,2106232557005608,would change the next record
+620,2148357208145721,would change the next record
+621,2191324352308636,would change the next record
+622,2235150839354809,would change the next record
+623,2279853856141906,would change the next record
+624,2325450933264745,would change the next record
+625,2371959951930040,would change the next record
+626,2419399150968641,would change the next record
+627,2467787133988014,would change the next record
+628,2517142876667775,would change the next record
+629,2567485734201131,would change the next record
+630,2618835448885154,would change the next record
+631,2671212157862858,would change the next record
+632,2724636401020116,would change the next record
+633,2779129129040519,would change the next record
+634,2834711711621330,would change the next record
+635,2891405945853757,would change the next record
+636,2949234064770833,would change the next record
+637,3008218746066250,would change the next record
+638,3068383120987575,would change the next record
+639,3129750783407327,would change the next record
+640,3192345799075474,would change the next record
+641,3256192715056984,would change the next record
+642,3321316569358124,would change the next record
+643,3387742900745287,would change the next record
+644,3455497758760193,would change the next record
+645,3524607713935397,would change the next record
+646,3595099868214105,would change the next record
+647,3667001865578388,would change the next record
+648,3740341902889956,would change the next record
+649,3815148740947756,would change the next record
+650,3891451715766712,would change the next record
+651,3969280750082047,would change the next record
+652,4048666365083688,would change the next record
+653,4129639692385362,would change the next record
+654,4212232486233070,would change the next record
+655,4296477135957732,would change the next record
+656,4382406678676887,would change the next record
+657,4470054812250425,would change the next record
+658,4559455908495434,would change the next record
+659,4650645026665343,would change the next record
+660,4743657927198650,would change the next record
+661,4838531085742623,would change the next record
+662,4935301707457476,would change the next record
+663,5034007741606626,would change the next record
+664,5134687896438759,would change the next record
+665,5237381654367535,would change the next record
+666,5342129287454886,would change the next record
+667,5448971873203984,would change the next record
+668,5557951310668064,would change the next record
+669,5669110336881426,would change the next record
+670,5782492543619055,would change the next record
+671,5898142394491437,would change the next record
+672,6016105242381266,would change the next record
+673,6136427347228892,would change the next record
+674,6259155894173470,would change the next record
+675,6384339012056940,would change the next record
+676,6512025792298079,would change the next record
+677,6642266308144041,would change the next record
+678,6775111634306922,would change the next record
+679,6910613866993061,would change the next record
+680,7048826144332923,would change the next record
+681,7189802667219582,would change the next record
+682,7333598720563974,would change the next record
+683,7480270694975254,would change the next record
+684,7629876108874760,would change the next record
+685,7782473631052256,would change the next record
+686,7938123103673302,would change the next record
+687,8096885565746769,would change the next record
+688,8258823277061705,would change the next record
+689,8423999742602940,would change the next record
+690,8592479737454999,would change the next record
+691,8764329332204099,would change the next record
+692,8939615918848181,would change the next record
+693,9118408237225145,would change the next record
+694,9300776401969648,would change the next record
+695,9486791930009041,would change the next record
+696,9676527768609222,would change the next record
+697,9870058323981407,would change the next record
+698,10067459490461036,would change the next record
+699,10268808680270257,would change the next record
+700,10474184853875663,would change the next record
+701,10683668550953177,would change the next record
+702,10897341921972241,would change the next record
+703,11115288760411686,would change the next record
+704,11337594535619920,would change the next record
+705,11564346426332319,would change the next record
+706,11795633354858966,would change the next record
+707,12031546021956146,would change the next record
+708,12272176942395269,would change the next record
+709,12517620481243175,would change the next record
+710,12767972890868039,would change the next record
+711,13023332348685400,would change the next record
+712,13283798995659108,would change the next record
+713,13549474975572291,would change the next record
+714,13820464475083737,would change the next record
+715,14096873764585412,would change the next record
+716,14378811239877121,would change the next record
+717,14666387464674664,would change the next record
+718,14959715213968158,would change the next record
+719,15258909518247522,would change the next record
+720,15564087708612473,would change the next record
+721,15875369462784723,would change the next record
+722,16192876852040418,would change the next record
+723,16516734389081227,would change the next record
+724,16847069076862852,would change the next record
+725,17184010458400110,would change the next record
+726,17527690667568113,would change the next record
+727,17878244480919476,would change the next record
+728,18235809370537866,would change the next record
+729,18600525557948624,would change the next record
+730,18972536069107597,would change the next record
+731,19351986790489749,would change the next record
+732,19739026526299544,would change the next record
+733,20133807056825535,would change the next record
+734,20536483197962046,would change the next record
+735,20947212861921287,would change the next record
+736,21366157119159713,would change the next record
+737,21793480261542908,would change the next record
+738,22229349866773767,would change the next record
+739,22673936864109243,would change the next record
+740,23127415601391428,would change the next record
+741,23589963913419257,would change the next record
+742,24061763191687643,would change the next record
+743,24542998455521396,would change the next record
+744,25033858424631824,would change the next record
+745,25534535593124461,would change the next record
+746,26045226304986951,would change the next record
+747,26566130831086691,would change the next record
+748,27097453447708425,would change the next record
+749,27639402516662594,would change the next record
+750,28192190566995846,would change the next record
+751,28756034378335763,would change the next record
+752,29331155065902479,would change the next record
+753,29917778167220529,would change the next record
+754,30516133730564940,would change the next record
+755,31126456405176239,would change the next record
+756,31748985533279764,would change the next record
+757,32383965243945360,would change the next record
+758,33031644548824268,would change the next record
+759,33692277439800754,would change the next record
+760,34366122988596770,would change the next record
+761,35053445448368706,would change the next record
+762,35754514357336081,would change the next record
+763,36469604644482803,would change the next record
+764,37198996737372460,would change the next record
+765,37942976672119910,would change the next record
+766,38701836205562309,would change the next record
+767,39475872929673556,would change the next record
+768,40265390388267028,would change the next record
+769,41070698196032369,would change the next record
+770,41892112159953017,would change the next record
+771,42729954403152078,would change the next record
+772,43584553491215120,would change the next record
+773,44456244561039423,would change the next record
+774,45345369452260212,would change the next record
+775,46252276841305417,would change the next record
+776,47177322378131526,would change the next record
+777,48120868825694157,would change the next record
+778,49083286202208041,would change the next record
+779,50064951926252202,would change the next record
+780,51066250964777247,would change the next record
+781,52087575984072792,would change the next record
+782,53129327503754248,would change the next record
+783,54191914053829333,would change the next record
+784,55275752334905920,would change the next record
+785,56381267381604039,would change the next record
+786,57508892729236120,would change the next record
+787,58659070583820843,would change the next record
+788,59832251995497260,would change the next record
+789,61028897035407206,would change the next record
+790,62249474976115351,would change the next record
+791,63494464475637659,would change the next record
+792,64764353765150413,would change the next record
+793,66059640840453422,would change the next record
+794,67380833657262491,would change the next record
+795,68728450330407741,would change the next record
+796,70103019337015896,would change the next record
+797,71505079723756214,would change the next record
+798,72935181318231339,would change the next record
+799,74393884944595966,would change the next record
+800,75881762643487886,would change the next record
+801,77399397896357644,would change the next record
+802,78947385854284797,would change the next record
+803,80526333571370493,would change the next record
+804,82136860242797903,would change the next record
+805,83779597447653862,would change the next record
+806,85455189396606940,would change the next record
+807,87164293184539079,would change the next record
+808,88907579048229861,would change the next record
+809,90685730629194459,would change the next record
+810,92499445241778349,would change the next record
+811,94349434146613916,would change the next record
+812,96236422829546195,would change the next record
+813,98161151286137119,would change the next record
+814,100124374311859862,would change the next record
+815,102126861798097060,would change the next record
+816,104169399034059002,would change the next record
+817,106252787014740183,would change the next record
+818,108377842755034987,would change the next record
+819,110545399610135687,would change the next record
+820,112756307602338401,would change the next record
+821,115011433754385170,would change the next record
+822,117311662429472874,would change the next record
+823,119657895678062332,would change the next record
+824,122051053591623579,would change the next record
+825,124492074663456051,would change the next record
+826,126981916156725173,would change the next record
+827,129521554479859677,would change the next record
+828,132111985569456871,would change the next record
+829,134754225280846009,would change the next record
+830,137449309786462930,would change the next record
+831,140198295982192189,would change the next record
+832,143002261901836033,would change the next record
+833,145862307139872754,would change the next record
+834,148779553282670210,would change the next record
+835,151755144348323615,would change the next record
+836,154790247235290088,would change the next record
+837,157886052179995890,would change the next record
+838,161043773223595808,would change the next record
+839,164264648688067725,would change the next record
+840,167549941661829080,would change the next record
+841,170900940495065662,would change the next record
+842,174318959304966976,would change the next record
+843,177805338491066316,would change the next record
+844,181361445260887643,would change the next record
+845,184988674166105396,would change the next record
+846,188688447649427504,would change the next record
+847,192462216602416055,would change the next record
+848,196311460934464377,would change the next record
+849,200237690153153665,would change the next record
+850,204242443956216739,would change the next record
+851,208327292835341074,would change the next record
+852,212493838692047896,would change the next record
+853,216743715465888854,would change the next record
+854,221078589775206632,would change the next record
+855,225500161570710765,would change the next record
+856,230010164802124981,would change the next record
+857,234610368098167481,would change the next record
+858,239302575460130831,would change the next record
+859,244088626969333448,would change the next record
+860,248970399508720117,would change the next record
+861,253949807498894520,would change the next record
+862,259028803648872411,would change the next record
+863,264209379721849860,would change the next record
+864,269493567316286858,would change the next record
+865,274883438662612596,would change the next record
+866,280381107435864848,would change the next record
+867,285988729584582145,would change the next record
+868,291708504176273788,would change the next record
+869,297542674259799264,would change the next record
+870,303493527744995250,would change the next record
+871,309563398299895155,would change the next record
+872,315754666265893059,would change the next record
+873,322069759591210921,would change the next record
+874,328511154783035140,would change the next record
+875,335081377878695843,would change the next record
+876,341783005436269760,would change the next record
+877,348618665544995156,would change the next record
+878,355591038855895060,would change the next record
+879,362702859633012962,would change the next record
+880,369956916825673222,would change the next record
+881,377356055162186687,would change the next record
+882,384903176265430421,would change the next record
+883,392601239790739030,would change the next record
+884,400453264586553811,would change the next record
+885,408462329878284888,would change the next record
+886,416631576475850586,would change the next record
+887,424964208005367598,would change the next record
+888,433463492165474950,would change the next record
+889,442132762008784449,would change the next record
+890,450975417248960138,would change the next record
+891,459994925593939341,would change the next record
+892,469194824105818128,would change the next record
+893,478578720587934491,would change the next record
+894,488150294999693181,would change the next record
+895,497913300899687045,would change the next record
+896,507871566917680786,would change the next record
+897,518028998256034402,would change the next record
+898,528389578221155091,would change the next record
+899,538957369785578193,would change the next record
+900,549736517181289757,would change the next record
+901,560731247524915553,would change the next record
+902,571945872475413865,would change the next record
+903,583384789924922143,would change the next record
+904,595052485723420586,would change the next record
+905,606953535437888998,would change the next record
+906,619092606146646778,would change the next record
+907,631474458269579714,would change the next record
+908,644103947434971309,would change the next record
+909,656986026383670736,would change the next record
+910,670125746911344151,would change the next record
+911,683528261849571035,would change the next record
+912,697198827086562456,would change the next record
+913,711142803628293706,would change the next record
+914,725365659700859581,would change the next record
+915,739872972894876773,would change the next record
+916,754670432352774309,would change the next record
+917,769763840999829796,would change the next record
+918,785159117819826392,would change the next record
+919,800862300176222920,would change the next record
+920,816879546179747379,would change the next record
+921,833217137103342327,would change the next record
+922,849881479845409174,would change the next record
+923,866879109442317358,would change the next record
+924,884216691631163706,would change the next record
+925,901901025463786981,would change the next record
+926,919939045973062721,would change the next record
+927,938337826892523976,would change the next record
+928,957104583430374456,would change the next record
+929,976246675098981946,would change the next record
+930,995771608600961585,would change the next record
+931,1015687040772980817,would change the next record
+932,1036000781588440434,would change the next record
+933,1056720797220209243,would change the next record
+934,1077855213164613428,would change the next record
+935,1099412317427905697,would change the next record
+936,1121400563776463811,would change the next record
+937,1143828575051993088,would change the next record
+938,1166705146553032950,would change the next record
+939,1190039249484093609,would change the next record
+940,1213840034473775482,would change the next record
+941,1238116835163250992,would change the next record
+942,1262879171866516012,would change the next record
+943,1288136755303846333,would change the next record
+944,1313899490409923260,would change the next record
+945,1340177480218121726,would change the next record
+946,1366981029822484161,would change the next record
+947,1394320650418933845,would change the next record
+948,1422207063427312522,would change the next record
+949,1450651204695858773,would change the next record
+950,1479664228789775949,would change the next record
+951,1509257513365571468,would change the next record
+952,1539442663632882898,would change the next record
+953,1570231516905540556,would change the next record
+954,1601636147243651368,would change the next record
+955,1633668870188524396,would change the next record
+956,1666342247592294884,would change the next record
+957,1699669092544140782,would change the next record
+958,1733662474395023598,would change the next record
+959,1768335723882924070,would change the next record
+960,1803702438360582552,would change the next record
+961,1839776487127794204,would change the next record
+962,1876572016870350089,would change the next record
+963,1914103457207757091,would change the next record
+964,1952385526351912233,would change the next record
+965,1991433236878950478,would change the next record
+966,2031261901616529488,would change the next record
+967,2071887139648860078,would change the next record
+968,2113324882441837280,would change the next record
+969,2155591380090674026,would change the next record
+970,2198703207692487507,would change the next record
+971,2242677271846337258,would change the next record
+972,2287530817283264004,would change the next record
+973,2333281433628929285,would change the next record
+974,2379947062301507871,would change the next record
+975,2427546003547538029,would change the next record
+976,2476096923618488790,would change the next record
+977,2525618862090858566,would change the next record
+978,2576131239332675738,would change the next record
+979,2627653864119329253,would change the next record
+980,2680206941401715839,would change the next record
+981,2733811080229750156,would change the next record
+982,2788487301834345160,would change the next record
+983,2844257047871032064,would change the next record
+984,2901142188828452706,would change the next record
+985,2959165032605021761,would change the next record
+986,3018348333257122197,would change the next record
+987,3078715299922264641,would change the next record
+988,3140289605920709934,would change the next record
+989,3203095398039124133,would change the next record
+990,3267157305999906616,would change the next record
+991,3332500452119904749,would change the next record
+992,3399150461162302844,would change the next record
+993,3467133470385548901,would change the next record
+994,3536476139793259880,would change the next record
+995,3607205662589125078,would change the next record
+996,3679349775840907580,would change the next record
+997,3752936771357725732,would change the next record
+998,3827995506784880247,would change the next record
+999,3904555416920577852,would change the next record

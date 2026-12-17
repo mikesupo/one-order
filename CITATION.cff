@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these results."
+title: "How fast does universal sequencing approach four?"
+type: software
+version: "1.0"
+authors:
+  - family-names: "Moniz"
+    given-names: "Michael S."
+    affiliation: "Solo Artificial Intelligence Laboratory (S.A.I.L.)"
+    orcid: "https://orcid.org/0009-0002-7869-5183"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "How fast does universal sequencing approach four?"
+  doi: "10.5281/zenodo.25315740"
+  year: 2026
+  version: "1.0"
+  license: CC-BY-NC-SA-4.0
+  authors:
+    - family-names: "Moniz"
+      given-names: "Michael S."
+      orcid: "https://orcid.org/0009-0002-7869-5183"

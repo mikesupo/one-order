@@ -1,0 +1,11 @@
+Exact ratio 9538995750196/2446821831881. A path of 28 bids attains it at zero-based threshold 528, bid 563.
+All predecessors < 9538995750196/2446821831881 first blocked position (one-based) 1000
+All predecessors <= 9538995750196/2446821831881 first blocked position (one-based) None
+All predecessors <= 97463/25000 first blocked position (one-based) 967
+All predecessors <= 387/100 first blocked position (one-based) 749
+All 1000 reverse steps verified by minimum improving subset weight.
+Tight steps (one-based): [13]
+Fixed 1001 supplies, 35 orders including the optimum, all above 97463/25000 by direct completion costs.
+Small checks: 13012 paths, 4276 meet the cumulative condition, 640 of them need the weaker test, 12552 have equal ratios overall.
+Counterexample (2,3,6): best bidding 3/2, best scheduling 9/5.
+PASS

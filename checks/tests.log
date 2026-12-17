@@ -1,0 +1,13 @@
+Job lists 1292 additional forced extended scans 1101 subset comparisons 73026
+Strict compression example 40000000003 vs 40000000002
+Stress test at 3/2: direct scan stalls, extended reaches (0, 1, 5, 13, 15, 31)
+Bidding DP vs exhaustive thresholds 288 at optimum and just below
+Lower transfer checked against 10476 job orders across 72 lists
+Hard family: n=64, R=51/16, first unreachable price number=36 (one-based)
+Hard family: n=512, R=243/64, first unreachable price number=376 (one-based)
+Hard family: n=1000, R=387/100, first unreachable price number=749 (one-based)
+Hard family: n=4096, R=1011/256, first unreachable price number=3152 (one-based)
+Hard family: n=32768, R=4083/1024, first unreachable price number=25990 (one-based)
+Hard family: n=125000, R=9987/2500, first unreachable price number=100459 (one-based)
+Hard family: n=262144, R=16371/4096, first unreachable price number=212180 (one-based)
+Finite-job checks passed

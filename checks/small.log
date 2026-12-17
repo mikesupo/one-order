@@ -1,0 +1,21 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'OneOrder.Small.phi_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.two_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.two_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.three_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.has3_swap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.has3_swap23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.three_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.two_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.three_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.schedule236' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.bidding236' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.bidding123' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.bidding_two_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneOrder.Small.bidding_three_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rejected alteration: charge only the last weight at the second step | SmallCases.lean:160:4: error: linarith failed to find a contradiction
+Rejected alteration: reduce the three-job uniform guarantee | SmallCases.lean:110:63: error: linarith failed to find a contradiction
+Rejected alteration: replace the scheduling value by the bidding value | SmallCases.lean:198:81: error: linarith failed to find a contradiction
+PASS. 16 theorem reports and 3 rejected alterations.

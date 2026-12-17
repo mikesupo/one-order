@@ -1,0 +1,12 @@
+Tree queries checked against all larger binary words: 5334
+Unique bid path at R*. Its first 13 bids saturate threshold 528.
+Minimum headroom after step 13: 2594374907879 at step 15, fixed threshold 599
+v[280] = 2558869243390 , v[281] = 2610046628258
+already in the forced ending 13
+attained 277
+exceeds the allowance at threshold 599 275
+would change the next record 435
+277 witnesses. Each passes 1000 reverse steps and 1000 fixed levels.
+Only reverse step 13 and fixed level 528 are tight in each witness.
+The remaining 723 jobs are excluded for every optimal schedule.
+PASS

@@ -1,0 +1,12 @@
+Backward DP from the exact target. D[0] = 0. Exactly one continuation at each of 28 bids.
+Unique zero-based bid indices (67, 122, 171, 216, 259, 300, 340, 379, 417, 454, 491, 527, 563, 598, 633, 667, 701, 734, 766, 798, 829, 859, 888, 916, 942, 966, 986, 999)
+Unique tight threshold 528. Bill 1354537396527832 versus 347448700127102
+Order 1 all 1000 steps and all 1000 fixed levels checked. Step 14 uses job 598
+Order 2 all 1000 steps and all 1000 fixed levels checked. Step 14 uses job 0
+Longest shared forward suffix (zero-based identifiers) (563, 527, 491, 454, 417, 379, 340, 300, 259, 216, 171, 122, 67)
+Witness (1, 2) bidding 3/2 schedule 3/2 best reverse orders [(0, 1)]
+Witness (2, 3, 6) bidding 3/2 schedule 9/5 best reverse orders [(1, 2, 0)]
+Witness (2, 3, 10) bidding 3/2 schedule 3/2 best reverse orders [(1, 0, 2)]
+Strict prices 847 lists, 187300 permutations, 343 strict improvements. All normalized costs equal record maxima.
+Ties allowed 791 lists, 61047 permutations, 2130 strict improvements. All normalized costs equal record maxima.
+PASS
